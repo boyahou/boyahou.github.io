@@ -15,7 +15,7 @@ sitemap: false
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:light;--bg:#eaf3f1;--card:#f4f9f8;--ink:#16302f;--mut:#4d6664;--line:#cfe2df;--deep:#0d4b4e;--soft:var(--bg);--tint:var(--card);--mid:#0d4b4e;--acc:#0d4b4e;--link:#0d5f63}
+:root{color-scheme:light;--bg:#fbf8f2;--card:#fffdf9;--ink:#1f2a29;--mut:#5c6461;--line:#ebe4d7;--deep:#0d4b4e;--soft:var(--bg);--tint:var(--card);--mid:#0d4b4e;--acc:#0d4b4e;--link:#0d5f63}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.62 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -56,10 +56,10 @@ nav .scroll a:hover,nav .scroll a:focus-visible{background:#ffffff1f;color:#fff}
 @media(max-width:760px){.hero .wrap{grid-template-columns:1fr;gap:24px}.photo{width:180px}}
 .hero p{font-size:17px;max-width:66ch}
 
-.links{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 26px}
-.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:15px;font-weight:500}
-.links a.pri{background:var(--deep);border-color:var(--deep);color:#fff}
-.links a:hover{background:var(--soft)}.links a.pri:hover{filter:brightness(1.08);background:var(--acc)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 26px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-size:15px;font-weight:500}
+
+.links a:hover{border-color:var(--deep);color:var(--deep)}
 .market{background:var(--card);border-left:3px solid var(--deep);padding:14px 18px;border-radius:0 8px 8px 0;margin-bottom:48px;font-size:15.5px}
 </style>
 <header class="hero" id="about">
@@ -70,7 +70,7 @@ nav .scroll a:hover,nav .scroll a:focus-visible{background:#ffffff1f;color:#fff}
       <p>I develop machine learning methods for complex systems in science and engineering, such as protein folding, cells responding to drugs, and power grids, with <strong>provable guarantees</strong>. My tool is the <strong>learned operator</strong>: a linear representation of nonlinear dynamics, built from trajectory data, that I use for learning, sampling, control and stability analysis.</p>
       <p>I am a postdoc at the <a href="https://csl.illinois.edu/">Coordinated Science Laboratory</a> and the <a href="https://www.igb.illinois.edu/">Carl R. Woese Institute for Genomic Biology</a>, working with <a href="https://maxim.ece.illinois.edu/">Maxim Raginsky</a> and <a href="https://ece.illinois.edu/about/directory/faculty/milenkov">Olgica Milenkovic</a>. I received my Ph.D. in ECE from UIUC, advised by <a href="https://ece.illinois.edu/about/directory/faculty/boses">Subhonmesh Bose</a>, and my B.Eng. in Electrical Engineering from Zhejiang University.</p>
       <div class="links">
-        <a class="pri" href="#statement">Research statement</a>
+        <a href="#statement">Research statement</a>
         <a href="assets/boya_CV_26.pdf">CV (PDF)</a>
         <a href="mailto:boyahou2@illinois.edu">boyahou2@illinois.edu</a>
         <a href="https://scholar.google.com/citations?view_op=search_authors&amp;mauthors=boya+hou&amp;hl=en&amp;oi=ao">Google Scholar</a>
@@ -119,7 +119,7 @@ nav .scroll a:hover,nav .scroll a:focus-visible{background:#ffffff1f;color:#fff}
 .tabs button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
 .tabs button[aria-selected=true]{background:var(--deep);border-color:var(--deep);color:#fff}
 .note{color:var(--mut);font-size:14px;margin:6px 0 10px}
-.grp{font:600 14px Inter,sans-serif;color:var(--mut);margin:30px 0 4px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+.grp{font:600 clamp(22px,2.6vw,26px)/1.2 "Source Serif 4",Georgia,serif;color:var(--ink);margin:40px 0 6px;padding-bottom:8px;border-bottom:2px solid var(--line)}
 .pub{display:grid;grid-template-columns:110px minmax(0,1fr);gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
 .ven{font:600 12.5px Inter,sans-serif;color:var(--acc);background:var(--tint);border-radius:6px;padding:5px 8px;align-self:start;text-align:center}
 .pub h3{font-size:18.5px;font-weight:600;margin-bottom:4px}
@@ -137,8 +137,7 @@ nav .scroll a:hover,nav .scroll a:focus-visible{background:#ffffff1f;color:#fff}
   <div class="tabs" role="tablist" id="tabs">
     <button role="tab" data-v="sel" aria-selected="true">Selected</button>
     <button role="tab" data-v="topic" aria-selected="false">By topic</button>
-    <button role="tab" data-v="type" aria-selected="false">By type</button>
-    <button role="tab" data-v="all" aria-selected="false">All, newest first</button>
+    <button role="tab" data-v="all" aria-selected="false">Full list</button>
   </div>
   <p class="note">* equal contribution. Titles link to the paper.</p>
   <div id="pubs" role="tabpanel"></div>
@@ -234,7 +233,7 @@ footer a{color:#fff}
 </main>
 <div id="statement" hidden>
 <style>
-#statement{font:17px/1.75 Inter,system-ui,sans-serif}
+#statement{font:16.5px/1.7 Inter,system-ui,sans-serif}
 #statement p{max-width:68ch}
 #statement .wrap{max-width:780px}
 #statement section{padding:44px 0;border-top:1px solid var(--line)}
@@ -248,11 +247,10 @@ footer a{color:#fff}
 </style>
 <style>
 #statement .head{background:var(--bg);color:var(--ink);padding:48px 0 32px}
-#statement .head h1{color:var(--acc)}
 #statement .head .k{font:600 14px Inter,sans-serif;color:var(--mid);margin:0 0 12px}
 #statement .head h1{font-size:clamp(34px,4.6vw,48px);line-height:1.08}
 #statement .head .sub{font:italic 400 clamp(18px,2.2vw,21px)/1.4 "Source Serif 4",Georgia,serif;color:var(--mut);margin:12px 0 0}
-#statement .intro p:first-child{font-size:18px}
+
 #statement .intro{padding-top:40px;border-top:0}
 </style>
 <header class="head"><div class="wrap">
@@ -262,7 +260,7 @@ footer a{color:#fff}
   <a class="back" href="#about">← Back to homepage</a>
 </div></header>
 <div class="toc"><div class="wrap scroll">
-  <a href="#operator-learning">I. Operator learning</a><a href="#sampling">II. Operator-guided sampling</a><a href="#applications">III. From theory to practice</a><a href="#future">IV. Future directions</a><a href="#references">References</a>
+  <a href="#operator-learning">I. Operator learning</a><a href="#sampling">II. Operator-guided sampling</a><a href="#applications">III. From theory to practice</a><a href="#future">IV. Future directions</a>
 </div></div>
 <section class="intro"><div class="wrap">
 <p>A growing share of AI's most consequential applications involve complex systems in science and engineering, such as a protein folding through a sequence of conformations, a cell responding to a drug, and a power grid operating with renewable generation. Learning, controlling, and sampling from such systems can be challenging: their behavior is nonlinear and often high-dimensional, and models must be learned from finite data, including data distributed across sources or arriving in streaming fashion. Moreover, the ultimate goal is not only to make predictions but also to quantify uncertainty, assess stability, generate realistic trajectories, and guide decision-making. Generic black-box models offer limited guarantees on what can be learned from finite data, and expose little of the structure these tasks require. Addressing these challenges calls for machine learning methods that exploit the structure of these systems and provide provable guarantees.</p>
@@ -366,7 +364,7 @@ const T = {
   op:  {n:"Operator learning with finite-sample guarantees", c:"#0d7a75", d:"Learning operator representations of nonlinear dynamical systems from trajectory data, with compression, multi-agent and online algorithms that scale to large, distributed and streaming data, applied to data-driven decision-making."},
   samp:{n:"Operator-guided sampling and steering of diffusion processes", c:"#c26a4a", d:"As a postdoctoral researcher, I extended my framework from learning to sampling, a core problem in machine learning and AI for science. Focusing on sampling rare transition paths between metastable states, I formulated the problem as an optimal stochastic control problem up to an exit time, and derived a controller that steers the diffusion process directly from the learned operator, without training a neural network. This work points to an operator-theoretic, data-efficient route to generative modeling for complex systems, which I will develop further in my future research."},
   app: {n:"Applications in scientific AI and engineering", c:"#7a5cc4", d:"", li:["Molecular and cellular dynamics","Analysis of drug intervention, in collaboration with AbbVie","Power grid operations"]},
-  ai:  {n:"Dynamical systems for AI", c:"#3a6ea5", d:"For example, data attribution and unlearning for large language models."}
+  ai:  {n:"Dynamical systems for AI", c:"#3a6ea5", d:"Data attribution and unlearning for large language models."}
 };
 
 
@@ -389,9 +387,10 @@ const P = [
  {t:"Sparse Learning of Kernel Transfer Operators",a:"B. Hou, S. Bose, U. Vaidya",v:"Asilomar Conference on Signals, Systems, and Computers, 2021",ven:"Asilomar",y:2021,k:"c",u:"https://ieeexplore.ieee.org/abstract/document/9723412",tg:["op"]},
  {t:"Powering Electric Aircraft at O'Hare Airport: A Case Study",a:"B. Hou, S. Bose, K. Haran",v:"IEEE Power and Energy Society General Meeting, 2020",ven:"IEEE PES GM",y:2020,k:"c",u:"https://ieeexplore.ieee.org/abstract/document/9281871",tg:["app"]},
  {t:"Nonparametric Methods for Learning Dynamical Systems",a:"B. Hou, S. Bose, N. Dahlin, U. Vaidya",v:"Monograph in preparation; sample chapters available",ven:"Monograph",y:2026,k:"mono",u:"assets/monograph_draft_boya.pdf",tg:["op"]},
+ {t:"Propagating Uncertainty Through System Dynamics in Reproducing Kernel Hilbert Space",a:"B. Hou, A. Ramapuram Matavalam, S. Bose, U. Vaidya",v:"Late-breaking poster, American Control Conference (ACC), 2023",ven:"ACC",y:2023,k:"ws",tg:["op"]},
  {t:"Multi Network RNA Velocity",a:"B. Hou, M. Raginsky, A. Pandey, O. Milenkovic",v:"NITMB MathBio Convergence Conference, 2025",ven:"Abstract",y:2025,k:"ws",tg:["app"]}
 ];
-const KN = {j:"Journal articles",c:"Conference proceedings",pre:"Preprints and submissions",mono:"Monograph",ws:"Workshops and abstracts"};
+const KN = {j:"Journal articles",c:"Conference proceedings",pre:"Preprints",mono:"Monograph (in preparation)",ws:"Workshops and non-archival venues"};
 
 const card = p => `<article class="pub"><div class="ven">${p.ven}</div><div>
   <h3>${p.u?`<a href="${p.u}">${p.t}</a>`:p.t}</h3>
@@ -403,9 +402,8 @@ const card = p => `<article class="pub"><div class="ven">${p.ven}</div><div>
 
 const views = {
   sel: () => P.filter(p=>p.sel).sort((a,b)=>a.sel-b.sel).map(card).join(''),
-  all: () => [...P].sort((a,b)=>b.y-a.y).map(card).join(''),
+  all: () => Object.keys(KN).map(k=>`<h3 class="grp">${KN[k]}</h3>`+P.filter(p=>p.k===k).sort((a,b)=>b.y-a.y).map(card).join('')).join(''),
   topic: () => Object.keys(T).map(k=>`<h3 class="grp" id="t-${k}">${T[k].n}</h3>`+P.filter(p=>p.tg[0]===k||(p.tg.includes(k)&&k!=='op')).map(card).join('')).join(''),
-  type: () => Object.keys(KN).map(k=>`<h3 class="grp">${KN[k]}</h3>`+P.filter(p=>p.k===k).map(card).join('')).join('')
 };
 const show = v => {
   pubs.innerHTML = views[v]();
@@ -432,21 +430,21 @@ const tb = [
 ];
 const ts = [
   ["Mar 2026","Autonomy Talks series","Talk"],
-  ["Dec 2025","Operator Learning in Control workshop, IEEE CDC, Rio de Janeiro (invited; unable to attend)","Invited"],
+  ["Dec 2025","Invited speaker, Operator Learning in Control workshop, 64th IEEE CDC, Rio de Janeiro (unable to attend due to visa concerns)",""],
   ["Apr 2025","11th Midwest Workshop on Control and Game Theory, UIUC","Poster"],
   ["Dec 2024","PSERC Industry Advisory Board meeting","Poster"],
   ["Oct 2024","Cornell ORIE Young Researchers Workshop","Poster"],
   ["Sep 2024","Sandia National Laboratories, Machine Learning and Deep Learning Workshop","Talk"],
   ["Jul 2024","Fields Institute, 4th Symposium on Machine Learning and Dynamical Systems","Poster"],
   ["May 2024","Alan Turing Institute, Machine Learning and Dynamical Systems Seminar","Talk"],
-  ["Apr 2024","10th Midwest Workshop on Control and Game Theory, Northwestern","Poster"],
+  ["Apr 2024","10th Midwest Workshop on Control and Game Theory, Northwestern","Lightning talk"],
   ["Apr 2024","UIUC, group of R. Srikant and C. Beck","Talk"],
   ["Mar 2024","MIT, group of N. Azizan","Talk"],
   ["Feb 2024","Georgia Tech, ARC Colloquium","Talk"],
   ["Nov 2023","Georgia Tech, Rising Stars in EECS Workshop","Talk"],
   ["Nov 2023","UIUC, Graduate Seminar in Special Topics","Talk"]
 ];
-const li = ([d,t,k]) => `<li><span>${d}</span><div>${t}<span class="kind">${k}</span></div></li>`;
+const li = ([d,t,k]) => `<li><span>${d}</span><div>${t}${k==='Poster'||k==='Lightning talk'?` <span class="kind">(${k.toLowerCase()})</span>`:''}</div></li>`;
 tBio.innerHTML = tb.map(li).join('');
 tSys.innerHTML = ts.map(li).join('');
 
