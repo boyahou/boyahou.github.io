@@ -1,11 +1,8 @@
 ---
-permalink: /
+permalink: /old-home/
 title: "Boya Hou"
 excerpt: "About me"
 author_profile: true
-redirect_from: 
-  - /about/
-  - /about.html
 ---
 <style>
 .pub-tabs button {
