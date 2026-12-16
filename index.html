@@ -1,0 +1,525 @@
+---
+layout: null
+permalink: /
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boya Hou</title>
+<meta name="claude:search" content="Academic homepage for a postdoctoral researcher in machine learning, operator theory and control. Visitors read a short bio, news and talks, research directions, and a publication list that can be filtered by selected, topic or full list. Clean white page with a deep teal header band, serif headings and an illustrated energy-landscape figure.">
+<meta name="description" content="Boya Hou — postdoc at UIUC working on operator learning, sampling and control for complex systems in science and engineering.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1716);--ink:light-dark(#18201f,#e7eeec);--mut:light-dark(#56625f,#a3b2ae);--line:light-dark(#e2e8e6,#25312f);--deep:light-dark(#0d4b4e,#0a3a3c);--soft:light-dark(#eef5f3,#15211f);--acc:light-dark(#d4512b,#f07a52);--link:light-dark(#0d5f63,#7fd1cc)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.62 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.12;margin:0}
+h2{font-size:clamp(28px,3.4vw,36px);margin-bottom:22px}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:64px 0;border-top:1px solid var(--line)}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--deep) 96%,transparent);backdrop-filter:blur(6px);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:24px;height:58px}
+nav b{font:600 19px "Source Serif 4",Georgia,serif;white-space:nowrap}
+nav .scroll{display:flex;gap:4px;margin-left:auto;scrollbar-width:none}
+nav .scroll a{color:#d9ecea;text-decoration:none;font-size:14.5px;padding:8px 10px;border-radius:6px;white-space:nowrap}
+nav .scroll a:hover,nav .scroll a:focus-visible{background:#ffffff1f;color:#fff}
+@media(max-width:640px){nav b{display:none}nav .scroll{margin-left:0}}
+</style>
+<nav aria-label="Sections"><div class="wrap">
+  <b>Boya Hou</b>
+  <div class="scroll">
+    <a href="#about">About</a><a href="#news">News</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#talks">Talks</a><a href="#statement">Research statement</a><a href="#teaching">Teaching</a><a href="#cv">CV</a>
+  </div>
+</div></nav>
+
+<main id="home">
+<style>
+.hero{background:var(--deep);color:#f3faf9;padding:56px 0 8px}
+.hero .wrap{display:grid;grid-template-columns:240px minmax(0,1fr);gap:48px;align-items:start}
+.photo{width:240px;aspect-ratio:1/1.1;border-radius:14px;object-fit:cover;object-position:50% 20%;border:3px solid #ffffff30;display:block}
+.hero h1{font-size:clamp(38px,5vw,52px);line-height:1.05;margin-bottom:18px}
+.hero h1 span{display:block;font-size:.42em;font-weight:400;opacity:.8;margin-top:8px;font-family:Inter,sans-serif}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;gap:24px}.photo{width:180px}}
+.hero p{font-size:17px;max-width:62ch;color:#dbeceb}
+.hero a{color:#fff}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 26px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #ffffff55;text-decoration:none;font-size:15px;font-weight:500}
+.links a.pri{background:var(--acc);border-color:var(--acc)}
+.links a:hover{background:#ffffff1f}.links a.pri:hover{filter:brightness(1.08);background:var(--acc)}
+.market{background:#ffffff14;border-left:4px solid var(--acc);padding:14px 18px;border-radius:0 8px 8px 0;margin-bottom:48px;font-size:15.5px}
+</style>
+<header class="hero" id="about">
+  <div class="wrap">
+    <img class="photo" src="images/boya%20FA23.jpeg" alt="Portrait of Boya Hou">
+    <div>
+      <h1>Boya Hou <small style="font-weight:400;font-size:.55em;opacity:.75">侯博雅</small><span>Postdoctoral Research Associate · University of Illinois Urbana-Champaign</span></h1>
+      <p>I develop machine learning methods for complex systems in science and engineering, such as protein folding, cells responding to drugs, and power grids, with <strong>provable guarantees</strong>. My tool is the <strong>learned operator</strong>: a linear representation of nonlinear dynamics, built from trajectory data, that I use for learning, sampling, control and stability analysis.</p>
+      <p>I am a postdoc at the <a href="https://csl.illinois.edu/">Coordinated Science Laboratory</a> and the <a href="https://www.igb.illinois.edu/">Carl R. Woese Institute for Genomic Biology</a>, working with <a href="https://maxim.ece.illinois.edu/">Maxim Raginsky</a> and <a href="https://ece.illinois.edu/about/directory/faculty/milenkov">Olgica Milenkovic</a>. I received my Ph.D. in ECE from UIUC, advised by <a href="https://ece.illinois.edu/about/directory/faculty/boses">Subhonmesh Bose</a>, and my B.Eng. in Electrical Engineering from Zhejiang University.</p>
+      <div class="links">
+        <a class="pri" href="#statement">Research statement</a>
+        <a href="assets/boya_CV_26.pdf">CV (PDF)</a>
+        <a href="mailto:boyahou2@illinois.edu">boyahou2@illinois.edu</a>
+        <a href="https://scholar.google.com/citations?view_op=search_authors&amp;mauthors=boya+hou&amp;hl=en&amp;oi=ao">Google Scholar</a>
+      </div>
+      <div class="market"><strong>I am on the 2026–27 academic job market</strong> for faculty positions. Read my <a href="#statement">research statement</a> or download my <a href="assets/boya_CV_26.pdf">CV</a>.</div>
+    </div>
+  </div>
+</header>
+
+<style>
+.news{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 48px}
+.item{display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.item time{font-size:13.5px;font-weight:600;color:var(--acc);padding-top:2px}
+.item p{margin:0}
+.more{margin-top:18px;background:none;border:1px solid var(--line);color:var(--ink);font:500 15px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;cursor:pointer}
+.more:hover{border-color:var(--link)}
+.item.hid{display:none}
+@media(max-width:760px){.news{grid-template-columns:1fr}}
+</style>
+<section id="news"><div class="wrap">
+  <h2>News</h2>
+  <div class="news" id="newsList"></div>
+  <button class="more" id="newsMore" aria-expanded="false">Show older news</button>
+</div></section>
+
+<style>
+#research{background:var(--soft)}
+.lead{max-width:74ch;font-size:17px;margin:0 0 32px;color:var(--ink)}
+.areas{display:grid;gap:16px}
+.area p,.area ul{max-width:78ch}
+.area.wide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:center}
+.fig{margin:0;background:var(--deep);border-radius:10px;padding:14px 14px 6px}
+.fig svg{width:100%;height:auto;display:block}
+.fig figcaption{color:#cfe4e2;font-size:13px;padding:8px 2px 6px}
+.area ul{margin:0 0 12px;padding-left:18px;color:var(--mut);font-size:15.5px}
+@media(max-width:760px){.area.wide{grid-template-columns:1fr}}
+.area{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:22px}
+.area h3{font-size:21px;margin-bottom:8px}
+.area p{margin:0 0 12px;color:var(--mut);font-size:15.5px}
+.area button{background:none;border:0;padding:0;color:var(--link);font:500 14.5px Inter,sans-serif;cursor:pointer;min-height:32px;text-decoration:underline;text-underline-offset:3px}
+.area .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;vertical-align:1px}
+</style>
+<section id="research"><div class="wrap">
+  <h2>Research</h2>
+  <p class="lead">Generic black-box models say little about what can be learned from finite data, and they expose little of the structure that control, sampling and stability analysis need. I study the evolution of <em>functions or distributions</em> of a system's state through transfer and Koopman operators. These operators are infinite-dimensional but linear, even when the system is nonlinear. I learn them from trajectory data with finite-sample guarantees and use their structure to design efficient algorithms.</p>
+  <div class="areas" id="areas"></div>
+</div></section>
+
+<style>
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.tabs button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+.note{color:var(--mut);font-size:14px;margin:6px 0 10px}
+.grp{font:600 14px Inter,sans-serif;color:var(--mut);margin:30px 0 4px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+.pub{display:grid;grid-template-columns:110px minmax(0,1fr);gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
+.ven{font:600 12.5px Inter,sans-serif;color:var(--deep);background:var(--soft);border-radius:6px;padding:5px 8px;align-self:start;text-align:center}
+:root[data-theme=dark] .ven{color:#bfe6e2}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .ven{color:#bfe6e2}}
+.pub h3{font-size:18.5px;font-weight:600;margin-bottom:4px}
+.pub h3 a{color:var(--ink);text-decoration:none}.pub h3 a:hover{color:var(--link);text-decoration:underline}
+.pub .au{margin:0;font-size:15px;color:var(--mut)}
+.pub .au b{color:var(--ink)}
+.pub .vn{margin:2px 0 0;font-size:14.5px;font-style:italic}
+.pub .sum{margin:8px 0 0;font-size:15px}
+.pub .tg{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.pub .tg span{font-size:12.5px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--mut)}
+@media(max-width:600px){.pub{grid-template-columns:1fr;gap:6px}.ven{justify-self:start}}
+</style>
+<section id="publications"><div class="wrap">
+  <h2>Publications</h2>
+  <div class="tabs" role="tablist" id="tabs">
+    <button role="tab" data-v="sel" aria-selected="true">Selected</button>
+    <button role="tab" data-v="topic" aria-selected="false">By topic</button>
+    <button role="tab" data-v="type" aria-selected="false">By type</button>
+    <button role="tab" data-v="all" aria-selected="false">All, newest first</button>
+  </div>
+  <p class="note">* equal contribution. Titles link to the paper.</p>
+  <div id="pubs" role="tabpanel"></div>
+</div></section>
+
+<style>
+#talks{background:var(--soft)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 48px}
+.cols h3{font-size:20px;margin:0 0 6px}
+.tl{list-style:none;margin:0 0 28px;padding:0}
+.tl li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.tl li span{color:var(--mut);font-size:14px}
+.kind{font-size:12.5px;color:var(--acc);font-weight:600;margin-left:4px}
+@media(max-width:760px){.cols{grid-template-columns:1fr}}
+</style>
+<section id="talks"><div class="wrap">
+  <h2>Talks and presentations</h2>
+  <div class="cols">
+    <div><h3>AI and ML for biology</h3><ul class="tl" id="tBio"></ul></div>
+    <div><h3>AI and ML for complex systems</h3><ul class="tl" id="tSys"></ul></div>
+  </div>
+</div></section>
+
+<style>
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:40px}
+.three h3{font-size:21px;margin-bottom:10px}
+.three ul{margin:0;padding-left:18px}
+.three li{margin-bottom:8px;font-size:15.5px}
+.three li span{color:var(--mut)}
+</style>
+<section id="teaching"><div class="wrap">
+  <h2>Teaching and service</h2>
+  <div class="three">
+    <div>
+      <h3>Teaching</h3>
+      <ul>
+        <li>Teaching Assistant, ECE 365 Data Science and Engineering, UIUC <span>· Fall 2021</span></li>
+        <li>Organized and taught a weekly reading group on <em>Learning in Games and Mean Field Games</em>, with the groups of S. Bose and T. Başar <span>· Fall 2023</span></li>
+        <li>Organized and taught a weekly reading group on <em>Functional and Operator-Theoretic Foundations of Learning</em>, joined by U. Vaidya (Clemson), A. Ramapuram Matavalam (AUS), S. Bose and their students <span>· 2021</span></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Service</h3>
+      <ul>
+        <li>Session organizer, <em>Operator Learning and Behavioral Modeling</em>, Allerton Conference <span>· 2026</span></li>
+        <li>Journal reviewer: JMLR, SICON, IEEE TAC, Applied Energy, Nonlinear Dynamics, Frontiers in Applied Mathematics and Statistics</li>
+        <li>Conference reviewer: ICLR, NeurIPS, AAAI, CDC, ACC, L4DC</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<style>
+#cv{background:var(--soft)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:40px}
+.facts h3{font-size:21px;margin-bottom:10px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.row span{color:var(--mut);font-size:14px;white-space:nowrap}
+.row small{display:block;color:var(--mut);font-size:14px}
+</style>
+<section id="cv"><div class="wrap">
+  <h2>Background and honors</h2>
+  <div class="facts">
+    <div>
+      <h3>Appointments and education</h3>
+      <div class="row"><div>Postdoctoral Research Associate, UIUC<small>CSL and Carl R. Woese Institute for Genomic Biology</small></div><span>2024–</span></div>
+      <div class="row"><div>Ph.D., Electrical and Computer Engineering, UIUC<small>Advisor: Subhonmesh Bose</small></div><span>2024</span></div>
+      <div class="row"><div>M.Eng., Electrical and Computer Engineering, UIUC</div><span>2019</span></div>
+      <div class="row"><div>B.Eng., Electrical Engineering, Zhejiang University</div><span>2019</span></div>
+    </div>
+    <div>
+      <h3>Awards and honors</h3>
+      <div id="awards"></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.fun p{max-width:70ch}
+.fun p{margin:0 0 14px;max-width:62ch}
+footer{background:var(--deep);color:#cfe4e2;padding:34px 0;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+footer a{color:#fff}
+</style>
+<section id="fun"><div class="wrap fun">
+  <div>
+    <h2>Beyond research</h2>
+    <p>Outside of mathematics and engineering, I dance. I have performed contemporary ballet and Han-Tang dance, a style of classical Chinese dance, with the Champaign Park District and the Zhejiang Wenqin Art Troupe.</p>
+    <p><a href="dance/">View rehearsal photos →</a></p>
+  </div>
+</div></section>
+
+</main>
+<div id="statement" hidden>
+<style>
+#statement{font:17px/1.7 "Source Serif 4",Georgia,serif}
+#statement .wrap{max-width:820px}
+#statement section{padding:44px 0;border-top:1px solid var(--line)}
+#statement section p{margin:0 0 16px}
+#statement .toc{position:sticky;top:58px;z-index:4;background:var(--bg);border-bottom:1px solid var(--line);font-family:Inter,system-ui,sans-serif}
+#statement .toc .scroll{display:flex;gap:6px;padding:10px 0}
+#statement .toc a{flex:none;font-size:14px;text-decoration:none;color:var(--ink);padding:6px 12px;border:1px solid var(--line);border-radius:999px;white-space:nowrap}
+#statement .toc a:hover{border-color:var(--link);color:var(--link)}
+#statement .back{display:inline-block;margin-top:22px;color:#fff;font:500 15px Inter,sans-serif}
+@media(max-width:900px){#statement .toc{position:static}}
+</style>
+<style>
+#statement .head{background:var(--deep);color:#f3faf9;padding:52px 0 44px}
+#statement .head .k{font:600 14px Inter,sans-serif;color:#bfe6e2;margin:0 0 12px}
+#statement .head h1{font-size:clamp(34px,4.6vw,48px);line-height:1.08}
+#statement .head .sub{font-style:italic;font-size:clamp(18px,2.2vw,22px);color:#dbeceb;margin:12px 0 0}
+#statement .intro p:first-child{font-size:19px}
+#statement .intro{padding-top:40px;border-top:0}
+</style>
+<header class="head"><div class="wrap">
+  <p class="k">Research statement · Boya Hou</p>
+  <h1>AI &amp; ML for Complex Systems through Operators</h1>
+  <p class="sub">Learning, sampling, and decision-making with provable guarantees</p>
+  <a class="back" href="#about">← Back to homepage</a>
+</div></header>
+<div class="toc"><div class="wrap scroll">
+  <a href="#operator-learning">I. Operator learning</a><a href="#sampling">II. Operator-guided sampling</a><a href="#applications">III. From theory to practice</a><a href="#future">IV. Future directions</a><a href="#references">References</a>
+</div></div>
+<section class="intro"><div class="wrap">
+<p>A growing share of AI's most consequential applications involve complex systems in science and engineering, such as a protein folding through a sequence of conformations, a cell responding to a drug, and a power grid operating with renewable generation. Learning, controlling, and sampling from such systems can be challenging: their behavior is nonlinear and often high-dimensional, and models must be learned from finite data, including data distributed across sources or arriving in streaming fashion. Moreover, the ultimate goal is not only to make predictions but also to quantify uncertainty, assess stability, generate realistic trajectories, and guide decision-making. Generic black-box models offer limited guarantees on what can be learned from finite data, and expose little of the structure these tasks require. Addressing these challenges calls for machine learning methods that exploit the structure of these systems and provide provable guarantees.</p>
+<p>My research addresses this need by developing machine learning methods for complex systems, spanning modeling, probabilistic sampling, control, and stability analysis. Drawing on statistical learning theory, operator theory, and control and dynamical systems, I take a unified approach to these problems through learned operator representations. Such operators act linearly even when the underlying system is nonlinear, and I leverage this linear structure to design efficient algorithms for each task.</p>
+<p>My doctoral work established the foundations of this approach: finite-sample guarantees for learning these operators from data, and compressed, multi-agent, and online algorithms that make operator learning practical for large, distributed, and streaming data. As a postdoctoral researcher, I have extended this framework to probabilistic sampling of rare events, using learned operators to steer diffusion processes toward rare transitions in molecular systems, a core problem in machine learning for molecular science. In collaboration with AbbVie Pharmaceuticals, I have also developed models of cellular dynamics to inform targeted drug intervention.</p>
+<p>My research has been recognized through several honors, including Rising Stars in EECS, the Best Poster Award at the Power Systems Engineering Research Center (PSERC) Industry Advisory Board Meeting, the Mavis Future Faculty Fellowship, the M.A. Pai Scholarship, and the NSF–Simons National Institute for Theory and Mathematics in Biology (NITMB) Early Career Travel Award. The key contributions of my Ph.D. and postdoctoral research are summarized below.</p>
+</div></section>
+
+<style>
+#statement .num{font:600 14px Inter,sans-serif;color:var(--acc);margin:0 0 6px!important}
+#statement section h2{font-size:clamp(26px,3.2vw,32px);margin-bottom:20px}
+#statement section h3{font-size:20px;margin:26px 0 8px}
+#statement .cite{white-space:nowrap;font-size:.92em}
+#statement .cite a{text-decoration:none}.cite a:hover{text-decoration:underline}
+#statement .withfig{display:block}
+#statement .fig{margin:8px 0 18px;background:var(--deep);border-radius:12px;padding:14px 14px 6px}
+#statement .fig svg{width:100%;height:auto;display:block}
+#statement .fig figcaption{color:#cfe4e2;font:13.5px/1.45 Inter,sans-serif;padding:8px 2px 6px}
+</style>
+<section id="operator-learning"><div class="wrap"><p class="num">I</p><h2>Operator Learning for Complex Systems: Foundations and Algorithms</h2><p>Learning and analyzing <em>nonlinear</em> dynamical systems with provable guarantees is a longstanding challenge. A central difficulty is representing the nonlinear evolution of the states of the system. My work instead studies the evolution of functions or distributions over states from an operator-theoretic perspective. The resulting transfer operators are <em>infinite-dimensional</em> yet <em>linear</em>, enabling spectral analysis. My doctoral work established nonparametric frameworks for learning these operators from trajectory data with finite-sample guarantees<span class="cite">[<a href="#ref-1">1</a>, <a href="#ref-2">2</a>, <a href="#ref-3">3</a>, <a href="#ref-4">4</a>, <a href="#ref-5">5</a>]</span>.
+I developed rigorous measure-theoretic foundations for nonparametric operator learning that connect how the data are sampled to the long-term statistical behavior of the system, clarifying what a finite trajectory can reveal about its underlying dynamics<span class="cite">[<a href="#ref-4">4</a>]</span>, and established sample-complexity results that quantify how estimation accuracy depends on data availability<span class="cite">[<a href="#ref-2">2</a>, <a href="#ref-4">4</a>]</span>. 
+I also introduced <em>compression</em> techniques to make these estimators scalable and regularize the learning problem<span class="cite">[<a href="#ref-1">1</a>, <a href="#ref-2">2</a>]</span>.
+Building on these foundations, I developed algorithms for two further problem settings. For decentralized multi-agent settings, I developed an algorithm in which agents exchange compressed local information to jointly estimate nonlinear dynamics<span class="cite">[<a href="#ref-3">3</a>]</span>. For streaming data, I developed stochastic operator gradient descent with built-in compression, the first nonparametric online algorithm for learning these operators with provable guarantees<span class="cite">[<a href="#ref-4">4</a>]</span>. I further integrated them into reinforcement learning.
+I also generalized this framework to controlled nonlinear systems learned directly from data<span class="cite">[<a href="#ref-6">6</a>]</span>.
+This body of work is the subject of a monograph in preparation<span class="cite">[<a href="#ref-7">7</a>]</span>.</p></div></section>
+<section id="sampling"><div class="wrap"><p class="num">II</p><h2>Operator-Guided Probabilistic Sampling</h2><div class="withfig"><div><p>Sampling from complex probability distributions is a fundamental problem in machine learning, and transition path sampling (TPS) is one of its most prominent and challenging rare-event instances<span class="cite">[<a href="#ref-8">8</a>, <a href="#ref-9">9</a>]</span>. In TPS, the trajectories of interest are transitions between stable conformations of a molecule, such as protein folding, which govern biological function. These transitions are rare: a molecule spends most of its time within one conformation, and because integration steps are on the femtosecond scale while transitions occur on far longer timescales, observing one by direct simulation is computationally prohibitive. Most existing machine learning methods fix the duration of a transition in advance and train a neural-network sampler by repeated simulation, which remains costly. Leveraging the operator learning framework from (I), I instead first learn an operator representation of the dynamics. Its eigenfunctions identify the stable conformations and yield the committor function, which measures how likely each state is to complete the transition. Using this operator, I formulate TPS as an optimal stochastic control problem up to an exit time whose cost penalizes the time a path lingers before it transitions. I derive the optimal controller in closed form<span class="cite">[<a href="#ref-10">10</a>]</span> and compute it from a single convex optimization problem, without neural-network training or additional simulation. The same learned operator thus both models the dynamics and determines how to steer them. I have validated this approach on synthetic double-well benchmarks and on alanine dipeptide, a small peptide that serves as the standard benchmark for molecular conformational change, and I am now extending it to fast-folding proteins. My goal is to establish operator-guided sampling as a scalable tool for scientific AI.</p></div><figure class="fig"><svg viewBox="0 0 520 330" role="img" aria-label="Illustration: a double-well energy landscape with a steered transition path from state A to state B">
+        <defs>
+          <linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2f8b86"/><stop offset="1" stop-color="#0d4b4e"/></linearGradient>
+        </defs>
+        <g stroke="#ffffff22" stroke-width="1">
+          <ellipse cx="150" cy="205" rx="120" ry="58" fill="none"/><ellipse cx="150" cy="205" rx="82" ry="38" fill="none"/><ellipse cx="150" cy="205" rx="44" ry="19" fill="none"/>
+          <ellipse cx="380" cy="190" rx="118" ry="56" fill="none"/><ellipse cx="380" cy="190" rx="78" ry="36" fill="none"/><ellipse cx="380" cy="190" rx="40" ry="17" fill="none"/>
+        </g>
+        <path d="M0 330 L0 70 C60 70 80 260 150 262 C215 264 220 120 265 118 C310 116 320 250 380 250 C445 250 470 80 520 60 L520 330Z" fill="url(#g)" opacity=".9"/>
+        <path d="M0 70 C60 70 80 260 150 262 C215 264 220 120 265 118 C310 116 320 250 380 250 C445 250 470 80 520 60" fill="none" stroke="#bfe6e2" stroke-width="2.5"/>
+        <path d="M150 205 C175 190 160 175 190 168 C215 160 205 140 235 128 C258 118 268 108 290 122 C315 138 318 150 340 160 C360 170 372 178 380 190" fill="none" stroke="#f07a52" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+        <circle cx="150" cy="205" r="7" fill="#fff"/><circle cx="380" cy="190" r="7" fill="#f07a52"/>
+        <text x="132" y="184" fill="#fff" font-family="Inter,sans-serif" font-size="15" font-weight="600">A</text>
+        <text x="372" y="168" fill="#fff" font-family="Inter,sans-serif" font-size="15" font-weight="600">B</text>
+        <text x="216" y="96" fill="#dbeceb" font-family="Inter,sans-serif" font-size="13">rare transition, steered</text>
+        <text x="20" y="320" fill="#bfe6e2" font-family="Inter,sans-serif" font-size="12">metastable state</text>
+        <text x="410" y="320" fill="#bfe6e2" font-family="Inter,sans-serif" font-size="12">metastable state</text>
+      </svg><figcaption>A learned operator identifies the metastable states A and B; an exit-time controller steers paths from A to B.</figcaption></figure></div></div></section>
+<section id="applications"><div class="wrap"><p class="num">III</p><h2>From Theory to Practice: System Biology and Power Systems</h2><p>While my research is theoretically grounded, I also developed practical algorithms motivated by real-world problems in power systems and systems biology. My work has benefited from collaborations with AbbVie Pharmaceuticals and PSERC, which have provided both funding and domain insights that strengthened my theoretical contributions.</p>
+<h3>Cellular dynamics and drug intervention</h3>
+<p>A cell's fate is not a static label but the outcome of a dynamical process, which makes systems and control theory a natural tool to study cellular behavior and principled drug intervention. My interdisciplinary work in systems biology focused on modeling cellular dynamics <span class="cite">[<a href="#ref-11">11</a>, <a href="#ref-12">12</a>]</span> from a control-theoretic perspective. I designed a spatially-coupled network RNA velocity model that integrates intracellular gene-regulatory structure with intercellular interactions to infer cell-cycle dynamics. This framework enables analysis of steady states, stability, and consensus-like behavior across cellular populations. It also provides a principled foundation for studying how targeted genetic perturbations propagate through regulatory networks and spatial cell neighborhoods. In collaboration with AbbVie, this framework informs strategies for targeted drug intervention and perturbation analysis from a control-theoretic perspective.</p>
+<h3>Power Systems</h3>
+<p>The modern power grid is a large-scale interconnected system whose complexity is rapidly increasing due to renewable energy integration and electrified transportation. First-principles models are often unavailable or unreliable for many components. Leveraging my operator learning framework, I developed data-driven algorithms for transient stability analysis <span class="cite">[<a href="#ref-13">13</a>]</span> and uncertainty propagation <span class="cite">[<a href="#ref-14">14</a>]</span>, providing practical tools for reliability assessment. This line of work culminated in a Best Poster Award from PSERC. I have also developed mathematical frameworks for integrating electrified transportation into the power grid <span class="cite">[<a href="#ref-15">15</a>, <a href="#ref-16">16</a>]</span>, earning second place in the USAEE Case Competition.</p></div></section>
+<section id="future"><div class="wrap"><p class="num">IV</p><h2>Future Visions</h2><p>Each contribution above rests on one unifying principle: for systems governed by complex dynamics, an operator representation learned from data provides structure that generic black-box models lack. Looking forward, building on the operator learning foundation, I aim to pursue three directions: (1) probabilistic sampling and generative models for complex systems, (2) composition and adaptation of multi-agent systems in uncertain environments, and (3) dynamical systems for AI.</p>
+<h3>Generative Modeling for Complex Systems</h3>
+<p>Many problems in modern generative modeling, including the time reversal underlying diffusion models, Schrödinger bridges, conditional generation, and reward guidance of pretrained models, can be cast as sampling from a tilt of a base distribution, a problem naturally addressed by optimal stochastic control. My work in (II) solves one such problem in closed form using learned operators, and I aim to extend it to generative modeling for complex systems, focusing on two applications.
+The first is generative modeling for molecular dynamics. I aim to generate dynamical behavior, including transition paths between metastable states, directly from operator models learned from short simulations, combining finite-sample guarantees with operator-based controls, and to scale this approach from alanine dipeptide and fast-folding proteins to larger conformational changes central to molecular biology.
+The second is cellular dynamics, where destructive measurements require trajectories to be constructed from population snapshots. Using dynamics learned from data, such as my RNA velocity models in (III), I aim to generate cell-state trajectories, uncover mechanisms of cell-fate regulation, and design interventions that steer cells toward desired fates. This work will integrate single-cell and spatial transcriptomic data, in continued collaboration with AbbVie.</p>
+<h3>Composable and Adaptive Systems</h3>
+<p>Complex systems are often modular, and the environments in which they operate change over time. The operator-based perspective I developed in (I) provides a unified view to address these two challenges by representing a system's dynamics as an operator. Leveraging the linearity, I aim to develop principled compositional frameworks in which subsystems, each represented as an operator, are combined via block-operator structures with coupling terms, giving rigorous mathematical foundations and “plug-and-play” toolkits for modular learning and control. In this view, a complex system is understood through the interconnection of its components. The behavior of the composite system can then be analyzed, and controllers designed, from component models without relearning the system as a whole.
+Maintaining operator representation also opens a route to <em>adaptation</em> in uncertain environments, which enables agent transfer and extrapolation from experience rather than re-solving each new environment from scratch. Diversity across a population of agents' operator representations then serves as a form of free exploration. This lays the foundation towards modular and adaptive frameworks for engineered and biological systems, and aligns with priorities of AbbVie, IARPA, ONR, AFOSR, and NIH.</p>
+<h3>Dynamical Systems for AI</h3>
+<p>Training and deploying AI models give rise to dynamics of their own: parameters evolve under a learning rule, and deployed AI models increasingly interact with other agents and their environment. Understanding and guiding these dynamics is essential for training AI models reliably and deploying them safely. I aim to develop an operator- and control-theoretic framework for both settings. During training, building on my prior work on data attribution for LLM unlearning<span class="cite">[<a href="#ref-17">17</a>]</span>, I plan to use the spectra of operator representations of training dynamics to assess stability and anticipate abrupt changes in training behavior. These representations also inform corrective interventions during training, such as reweighting training examples or unlearning specific data. For deployed systems that interconnect with multiple agents and environments, the compositional framework proposed above extends naturally: each component is represented as an operator, and their interactions are captured through coupling terms, providing a principled way to analyze the interconnected system.</p></div></section>
+
+<style>
+#statement #references{background:var(--soft)}
+#statement #references ol{padding-left:26px;margin:0;font-size:15px;line-height:1.55}
+#statement #references li{margin-bottom:10px;padding-left:4px}
+#statement #references li:target{background:color-mix(in srgb,var(--acc) 14%,transparent);border-radius:4px}
+</style>
+<section id="references"><div class="wrap">
+<h2>References</h2>
+<ol>
+<li id="ref-1"><b>B. Hou</b>, S. Bose, U. Vaidya. Sparse learning of kernel transfer operators. <i>Proceedings of the 55th Asilomar Conference on Signals, Systems, and Computers</i>, pp. 130–134. IEEE, 2021. <a href="https://ieeexplore.ieee.org/abstract/document/9723412">Link</a></li>
+<li id="ref-2"><b>B. Hou</b>, S. Sanjari, N. Dahlin, S. Bose, U. Vaidya. Sparse learning of dynamical system in reproducing kernel Hilbert space: An operator-theoretic approach. <i>International Conference on Machine Learning (ICML)</i>, 2023. <a href="https://proceedings.mlr.press/v202/hou23c.html">Link</a></li>
+<li id="ref-3"><b>B. Hou</b>, S. Sanjari, N. Dahlin, S. Bose. Compressed decentralized learning of conditional mean embedding operators in reproducing kernel Hilbert space. <i>AAAI Conference on Artificial Intelligence</i>, 2023. <a href="https://ojs.aaai.org/index.php/AAAI/article/view/25956">Link</a></li>
+<li id="ref-4"><b>B. Hou</b>, S. Sanjari, A. Koppel, N. Dahlin, S. Bose. Nonparametric sparse online learning of the Koopman operator. <i>SIAM Journal on Control and Optimization (SICON)</i>, to appear, 2026. <a href="https://arxiv.org/abs/2405.07432">Link</a></li>
+<li id="ref-5">J. Lee, B. Hamzi, <b>B. Hou</b>, H. Owhadi, G. Santin, U. Vaidya. Kernel methods for the approximation of the eigenfunctions of the Koopman operator. <i>Physica D: Nonlinear Phenomena</i>, 134662, 2025. <a href="https://www.sciencedirect.com/science/article/abs/pii/S0167278925001411">Link</a></li>
+<li id="ref-6"><b>B. Hou</b>, M. Raginsky. A behavioral framework for data-driven modeling of nonlinear systems in vector-valued reproducing kernel Hilbert spaces. Under revision at <i>IEEE Transactions on Automatic Control</i>, 2026. arXiv:2605.07052. <a href="https://arxiv.org/abs/2605.07052">Link</a></li>
+<li id="ref-7"><b>B. Hou</b>, S. Bose, N. Dahlin, U. Vaidya. Kernel method for dynamical systems. Monograph in preparation; sample chapters available, 2026. <a href="assets/monograph_draft_boya.pdf">Link</a></li>
+<li id="ref-8">L. Holdijk, Y. Du, F. Hooft, P. Jaini, B. Ensing, M. Welling. Stochastic optimal control for collective variable free sampling of molecular transition paths. <i>Advances in Neural Information Processing Systems</i>, 36:79540–79556, 2023.</li>
+<li id="ref-9">K. Seong, S. Park, S. Kim, W. Y. Kim, S. Ahn. Transition path sampling with improved off-policy training of diffusion path samplers. <i>International Conference on Learning Representations (ICLR)</i>, 2025.</li>
+<li id="ref-10"><b>B. Hou</b>, S. Wang, S. Ambekar, M. Raginsky, O. Milenkovic. Transition path sampling using Koopman operator and optimal stochastic control. In submission, 2026. arXiv:2610.10054. Short version accepted at a NeurIPS 2026 workshop. <a href="https://arxiv.org/abs/2610.10054">Link</a></li>
+<li id="ref-11"><b>B. Hou</b>, M. Raginsky, A. Pandey, O. Milenkovic. Multi network RNA velocity. Abstract presented at the NITMB MathBio Convergence Conference, 2025.</li>
+<li id="ref-12"><b>B. Hou</b>, M. Raginsky, A. Pandey, O. Milenkovic. Spatially-coupled network RNA velocities: A control-theoretic perspective. In submission, 2026. arXiv:2601.01018. <a href="https://arxiv.org/abs/2601.01018">Link</a></li>
+<li id="ref-13">A. Ramapuram Matavalam, <b>B. Hou</b>, H. Choi, S. Bose, U. Vaidya. Data-driven transient stability analysis using the Koopman operator. <i>International Journal of Electrical Power &amp; Energy Systems</i>, 162:110307, 2024. <a href="https://www.sciencedirect.com/science/article/pii/S0142061524005301">Link</a></li>
+<li id="ref-14"><b>B. Hou</b>, A. Ramapuram Matavalam, S. Bose, U. Vaidya. Propagating uncertainty through system dynamics in reproducing kernel Hilbert space. <i>Physica D: Nonlinear Phenomena</i>, 463:134168, 2024. <a href="https://www.sciencedirect.com/science/article/pii/S0167278924001192">Link</a></li>
+<li id="ref-15"><b>B. Hou</b>, S. Bose, L. Marla, K. Haran. Impact of aviation electrification on airports: Flight scheduling and charging. <i>IEEE Transactions on Intelligent Transportation Systems</i>, 2023. <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10296862">Link</a></li>
+<li id="ref-16"><b>B. Hou</b>, S. Bose, K. Haran. Powering electric aircraft at O'Hare airport: A case study. <i>IEEE Power &amp; Energy Society General Meeting</i>, 2020. <a href="https://ieeexplore.ieee.org/abstract/document/9281871">Link</a></li>
+<li id="ref-17">P. Niu*, E. Ma*, <b>B. Hou</b>*, H. Zhou, D. Zhou, H. Zhang, S. R. Etesami, O. Milenkovic. GUARD: Guided unlearning and retention via data attribution for large language models. In submission, 2026. arXiv:2506.10946. <a href="https://arxiv.org/abs/2506.10946">Link</a></li>
+<li id="ref-18">B. Jing, H. Stärk, T. Jaakkola, B. Berger. Generative modeling of molecular dynamics trajectories. <i>Advances in Neural Information Processing Systems</i>, 37:40534–40564, 2024.</li>
+</ol>
+</div></section>
+</div>
+<footer><div class="wrap">
+  <div>Boya Hou · 123 Coordinated Science Laboratory, 1308 W Main St, Urbana, IL 61801</div>
+  <div><a href="mailto:boyahou2@illinois.edu">boyahou2@illinois.edu</a> · <a href="assets/boya_CV_26.pdf">CV</a> · Last updated December 2026</div>
+</div></footer>
+
+<script>
+{
+const ME = s => s.replace(/B\. Hou(\*?)/, '<b>B. Hou$1</b>');
+
+const news = [
+  ["Jan 2027","Invited talk at the <strong>Joint Mathematics Meetings</strong>, AMS Special Session on Recent Advances in Scientific Machine Learning."],
+  ["Dec 2026","Presenting <em>Transition Path Sampling Using Koopman Operators and Exit-Time Optimal Control</em> at the NeurIPS 2026 workshop on Dynamics at the Frontiers of Optimization, Sampling, and Games."],
+  ["Oct 2026","New preprint: <a href=\"https://arxiv.org/abs/2610.10054\">transition path sampling with Koopman operators and exit-time optimal control</a>."],
+  ["Sep 2026","Organized the session <em>Operator Learning and Behavioral Modeling</em> at the Allerton Conference."],
+  ["2026","<em>Nonparametric Sparse Online Learning of the Koopman Operator</em> accepted to the <strong>SIAM Journal on Control and Optimization</strong>."],
+  ["May 2026","Talk at the IGB Symposium, UIUC."],
+  ["Mar 2026","Talk in the Autonomy Talks series on AI and ML for complex systems."],
+  ["Jan 2026","New preprint: <a href=\"https://arxiv.org/abs/2601.01018\">spatially-coupled network RNA velocities</a>, in collaboration with AbbVie."],
+  ["Aug 2025","Talk at the NSF-Simons NITMB MathBio Convergence Conference, with an NITMB Early Career Travel Award."],
+  ["Oct 2024","Started as a postdoc at CSL and the Carl R. Woese Institute for Genomic Biology."],
+  ["2024","Defended my Ph.D. at UIUC. Best Poster Award at the PSERC Industry Advisory Board meeting."]
+];
+const SHOW = 6;
+newsList.innerHTML = news.map(([d,t],i)=>`<div class="item${i>=SHOW?' hid':''}"><time>${d}</time><p>${t}</p></div>`).join('');
+newsMore.onclick = () => {
+  const open = newsMore.getAttribute('aria-expanded')==='true';
+  document.querySelectorAll('#newsList .item').forEach((e,i)=>{ if(i>=SHOW) e.classList.toggle('hid', open); });
+  newsMore.setAttribute('aria-expanded', String(!open));
+  newsMore.textContent = open ? 'Show older news' : 'Show less';
+};
+
+const T = {
+  op:  {n:"Operator learning with finite-sample guarantees", c:"#0d7a75", d:"Learning operator representations of nonlinear dynamical systems from trajectory data, with compression, multi-agent and online algorithms that scale to large, distributed and streaming data, applied to data-driven decision-making."},
+  samp:{n:"Operator-guided sampling and steering of diffusion processes", c:"#d4512b", d:"Learning-based methods that combine operator learning with optimal stochastic control to sample from target path measures, applied to rare-event sampling in molecular dynamics, with natural extensions to generative modeling with diffusion models and Schr\u00f6dinger bridges."},
+  app: {n:"Applications in scientific AI and engineering", c:"#7a5cc4", d:"", li:["Molecular and cellular dynamics","Analysis of drug intervention, in collaboration with AbbVie","Power grid operations"]},
+  ai:  {n:"Dynamical systems for AI", c:"#3a6ea5", d:"For example, data attribution and unlearning for large language models."}
+};
+const FIG = `<figure class="fig"><svg viewBox="0 0 520 330" role="img" aria-label="Illustration: a double-well energy landscape with a steered transition path from state A to state B">
+        <defs>
+          <linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2f8b86"/><stop offset="1" stop-color="#0d4b4e"/></linearGradient>
+        </defs>
+        <g stroke="#ffffff22" stroke-width="1">
+          <ellipse cx="150" cy="205" rx="120" ry="58" fill="none"/><ellipse cx="150" cy="205" rx="82" ry="38" fill="none"/><ellipse cx="150" cy="205" rx="44" ry="19" fill="none"/>
+          <ellipse cx="380" cy="190" rx="118" ry="56" fill="none"/><ellipse cx="380" cy="190" rx="78" ry="36" fill="none"/><ellipse cx="380" cy="190" rx="40" ry="17" fill="none"/>
+        </g>
+        <path d="M0 330 L0 70 C60 70 80 260 150 262 C215 264 220 120 265 118 C310 116 320 250 380 250 C445 250 470 80 520 60 L520 330Z" fill="url(#g)" opacity=".9"/>
+        <path d="M0 70 C60 70 80 260 150 262 C215 264 220 120 265 118 C310 116 320 250 380 250 C445 250 470 80 520 60" fill="none" stroke="#bfe6e2" stroke-width="2.5"/>
+        <path d="M150 205 C175 190 160 175 190 168 C215 160 205 140 235 128 C258 118 268 108 290 122 C315 138 318 150 340 160 C360 170 372 178 380 190" fill="none" stroke="#f07a52" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+        <circle cx="150" cy="205" r="7" fill="#fff"/><circle cx="380" cy="190" r="7" fill="#f07a52"/>
+        <text x="132" y="184" fill="#fff" font-family="Inter,sans-serif" font-size="15" font-weight="600">A</text>
+        <text x="372" y="168" fill="#fff" font-family="Inter,sans-serif" font-size="15" font-weight="600">B</text>
+        <text x="216" y="96" fill="#dbeceb" font-family="Inter,sans-serif" font-size="13">rare transition, steered</text>
+        <text x="20" y="320" fill="#bfe6e2" font-family="Inter,sans-serif" font-size="12">metastable state</text>
+        <text x="410" y="320" fill="#bfe6e2" font-family="Inter,sans-serif" font-size="12">metastable state</text>
+      </svg><figcaption>Transition path sampling: a learned Koopman operator identifies the metastable states, and a closed-form exit-time controller steers paths between them.</figcaption></figure>`;
+
+const P = [
+ {t:"Transition Path Sampling Using Koopman Operators and Exit-Time Optimal Control",a:"B. Hou*, S. Wang*, S. Ambekar, M. Raginsky, O. Milenkovic",v:"In submission, 2026. Short version accepted at a NeurIPS 2026 workshop",ven:"Preprint",y:2026,k:"pre",u:"https://arxiv.org/abs/2610.10054",tg:["samp","op","app"],sel:3,
+  s:"Learns an operator representation of molecular dynamics whose spectrum identifies the metastable states, then casts sampling of rare transitions as an exit-time optimal control problem. The controller has a closed form and comes from one convex program, with no neural-network training or simulation in the loop. Validated on alanine dipeptide."},
+ {t:"Spatially-Coupled Network RNA Velocities: A Control-Theoretic Perspective",a:"B. Hou, M. Raginsky, A. Pandey, O. Milenkovic",v:"Under review at IEEE Transactions on Control of Network Systems, 2026",ven:"Preprint",y:2026,k:"pre",u:"https://arxiv.org/abs/2601.01018",tg:["app"],sel:4,
+  s:"A network RNA velocity model that couples gene-regulatory structure inside cells with interactions between cells, which lets us analyze steady states, stability and consensus across cell populations. With AbbVie."},
+ {t:"Nonparametric Sparse Online Learning of the Koopman Operator",a:"B. Hou, S. Sanjari, N. Dahlin, A. Koppel, S. Bose",v:"SIAM Journal on Control and Optimization (SICON), to appear, 2026",ven:"SICON",y:2026,k:"j",u:"https://arxiv.org/abs/2405.07432",tg:["op"],sel:1,
+  s:"Stochastic operator gradient descent: the first online algorithm for learning these operators with provable guarantees, with asymptotic and finite-time convergence and built-in compression."},
+ {t:"Sparse Learning of Dynamical Systems in Reproducing Kernel Hilbert Space: An Operator-Theoretic Approach",a:"B. Hou, S. Sanjari, N. Dahlin, S. Bose, U. Vaidya",v:"International Conference on Machine Learning (ICML), 2023",ven:"ICML",y:2023,k:"c",u:"https://proceedings.mlr.press/v202/hou23c.html",tg:["op"],sel:2,
+  s:"The first finite-sample convergence guarantees for learning transfer operators from trajectory data, in discrete and continuous time, with a compression scheme that scales the algorithm and regularizes the problem."},
+ {t:"A Behavioral Framework for Data-Driven Modeling of Nonlinear Systems in Vector-Valued Reproducing Kernel Hilbert Spaces",a:"B. Hou, M. Raginsky",v:"Under revision at IEEE Transactions on Automatic Control, 2026",ven:"Preprint",y:2026,k:"pre",u:"https://arxiv.org/abs/2605.07052",tg:["op"]},
+ {t:"GUARD: Guided Unlearning and Retention via Data Attribution for Large Language Models",a:"P. Niu*, E. Ma*, B. Hou*, H. Zhou, D. Zhou, H. Zhang, R. Etesami, O. Milenkovic",v:"In submission, 2026",ven:"Preprint",y:2026,k:"pre",u:"https://arxiv.org/abs/2506.10946",tg:["ai"]},
+ {t:"Kernel Methods for the Approximation of the Eigenfunctions of the Koopman Operator",a:"J. Lee, B. Hamzi, B. Hou, H. Owhadi, G. Santin, U. Vaidya",v:"Physica D: Nonlinear Phenomena, 2025",ven:"Physica D",y:2025,k:"j",u:"https://www.sciencedirect.com/science/article/abs/pii/S0167278925001411",tg:["op"]},
+ {t:"Data-Driven Transient Stability Analysis Using the Koopman Operator",a:"A. Ramapuram Matavalam, B. Hou, H. Choi, S. Bose, U. Vaidya",v:"International Journal of Electrical Power and Energy Systems, 2024",ven:"IJEPES",y:2024,k:"j",u:"https://www.sciencedirect.com/science/article/pii/S0142061524005301",tg:["app","op"]},
+ {t:"Propagating Uncertainty Through System Dynamics in Reproducing Kernel Hilbert Space",a:"B. Hou, A. Ramapuram Matavalam, S. Bose, U. Vaidya",v:"Physica D: Nonlinear Phenomena, special issue on Machine Learning and Dynamical Systems, 2024",ven:"Physica D",y:2024,k:"j",u:"https://www.sciencedirect.com/science/article/pii/S0167278924001192",tg:["op","app"]},
+ {t:"Compressed Decentralized Learning of Conditional Mean Embedding Operators in Reproducing Kernel Hilbert Space",a:"B. Hou, S. Sanjari, N. Dahlin, S. Bose",v:"AAAI Conference on Artificial Intelligence, 2023",ven:"AAAI",y:2023,k:"c",u:"https://ojs.aaai.org/index.php/AAAI/article/view/25956",tg:["op"]},
+ {t:"Impact of Aviation Electrification on Airports: Flight Scheduling and Charging",a:"B. Hou, S. Bose, L. Marla, K. Haran",v:"IEEE Transactions on Intelligent Transportation Systems, 2023",ven:"IEEE T-ITS",y:2023,k:"j",u:"https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10296862",tg:["app"]},
+ {t:"Sparse Learning of Kernel Transfer Operators",a:"B. Hou, S. Bose, U. Vaidya",v:"Asilomar Conference on Signals, Systems, and Computers, 2021",ven:"Asilomar",y:2021,k:"c",u:"https://ieeexplore.ieee.org/abstract/document/9723412",tg:["op"]},
+ {t:"Powering Electric Aircraft at O'Hare Airport: A Case Study",a:"B. Hou, S. Bose, K. Haran",v:"IEEE Power and Energy Society General Meeting, 2020",ven:"IEEE PES GM",y:2020,k:"c",u:"https://ieeexplore.ieee.org/abstract/document/9281871",tg:["app"]},
+ {t:"Nonparametric Methods for Learning Dynamical Systems",a:"B. Hou, S. Bose, N. Dahlin, U. Vaidya",v:"Monograph in preparation; sample chapters available",ven:"Monograph",y:2026,k:"mono",u:"assets/monograph_draft_boya.pdf",tg:["op"]},
+ {t:"Multi Network RNA Velocity",a:"B. Hou, M. Raginsky, A. Pandey, O. Milenkovic",v:"NITMB MathBio Convergence Conference, 2025",ven:"Abstract",y:2025,k:"ws",tg:["app"]}
+];
+const KN = {j:"Journal articles",c:"Conference proceedings",pre:"Preprints and submissions",mono:"Monograph",ws:"Workshops and abstracts"};
+
+const card = p => `<article class="pub"><div class="ven">${p.ven}</div><div>
+  <h3>${p.u?`<a href="${p.u}">${p.t}</a>`:p.t}</h3>
+  <p class="au">${ME(p.a)}</p>
+  <p class="vn">${p.v}</p>
+  ${p.s?`<p class="sum">${p.s}</p>`:''}
+  <div class="tg">${p.tg.map(k=>`<span>${T[k].n}</span>`).join('')}</div>
+</div></article>`;
+
+const views = {
+  sel: () => P.filter(p=>p.sel).sort((a,b)=>a.sel-b.sel).map(card).join(''),
+  all: () => [...P].sort((a,b)=>b.y-a.y).map(card).join(''),
+  topic: () => Object.keys(T).map(k=>`<h3 class="grp" id="t-${k}">${T[k].n}</h3>`+P.filter(p=>p.tg[0]===k||(p.tg.includes(k)&&k!=='op')).map(card).join('')).join(''),
+  type: () => Object.keys(KN).map(k=>`<h3 class="grp">${KN[k]}</h3>`+P.filter(p=>p.k===k).map(card).join('')).join('')
+};
+const show = v => {
+  pubs.innerHTML = views[v]();
+  tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected', String(b.dataset.v===v)));
+};
+tabs.addEventListener('click', e => { const b = e.target.closest('button'); if (b) show(b.dataset.v); });
+show('sel');
+
+areas.innerHTML = Object.entries(T).map(([k,o])=>{
+  const body = `<h3><span class="dot" style="background:${o.c}"></span>${o.n}</h3>${o.d?`<p>${o.d}</p>`:''}${o.li?`<ul>${o.li.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}<button data-k="${k}">See papers \u2192</button>`;
+  return k==='samp' ? `<div class="area wide"><div>${body}</div>${FIG}</div>` : `<div class="area">${body}</div>`;
+}).join('');
+areas.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  show('topic');
+  document.getElementById('t-'+b.dataset.k)?.scrollIntoView({behavior:'smooth'});
+});
+
+const tb = [
+  ["Jan 2027","Joint Mathematics Meetings, AMS Special Session on Recent Advances in Scientific ML","Talk"],
+  ["Dec 2026","NeurIPS workshop: Dynamics at the Frontiers of Optimization, Sampling, and Games","Workshop"],
+  ["May 2026","IGB Symposium, UIUC","Talk"],
+  ["Aug 2025","NSF-Simons NITMB MathBio Convergence Conference","Talk"]
+];
+const ts = [
+  ["Mar 2026","Autonomy Talks series","Talk"],
+  ["Dec 2025","Operator Learning in Control workshop, IEEE CDC, Rio de Janeiro (invited; unable to attend)","Invited"],
+  ["Apr 2025","11th Midwest Workshop on Control and Game Theory, UIUC","Poster"],
+  ["Dec 2024","PSERC Industry Advisory Board meeting","Poster"],
+  ["Oct 2024","Cornell ORIE Young Researchers Workshop","Poster"],
+  ["Sep 2024","Sandia National Laboratories, Machine Learning and Deep Learning Workshop","Talk"],
+  ["Jul 2024","Fields Institute, 4th Symposium on Machine Learning and Dynamical Systems","Poster"],
+  ["May 2024","Alan Turing Institute, Machine Learning and Dynamical Systems Seminar","Talk"],
+  ["Apr 2024","10th Midwest Workshop on Control and Game Theory, Northwestern","Poster"],
+  ["Apr 2024","UIUC, group of R. Srikant and C. Beck","Talk"],
+  ["Mar 2024","MIT, group of N. Azizan","Talk"],
+  ["Feb 2024","Georgia Tech, ARC Colloquium","Talk"],
+  ["Nov 2023","Georgia Tech, Rising Stars in EECS Workshop","Talk"],
+  ["Nov 2023","UIUC, Graduate Seminar in Special Topics","Talk"]
+];
+const li = ([d,t,k]) => `<li><span>${d}</span><div>${t}<span class="kind">${k}</span></div></li>`;
+tBio.innerHTML = tb.map(li).join('');
+tSys.innerHTML = ts.map(li).join('');
+
+const aw = [
+  ["NSF-Simons NITMB Early Career Travel Award","2025"],
+  ["Best Poster Award, PSERC Industry Advisory Board meeting","2024"],
+  ["Rising Stars in EECS, Georgia Tech","2023"],
+  ["Mavis Future Faculty Fellow, UIUC","2023–24"],
+  ["M.A. Pai Scholarship, UIUC","2023"],
+  ["AAAI Student Scholarship","2023"],
+  ["Second place, USAEE Case Competition","2019"],
+  ["UCLA CSST Scholarship","2017"]
+];
+awards.innerHTML = aw.map(([t,y])=>`<div class="row"><div>${t}</div><span>${y}</span></div>`).join('');
+}
+</script>
+<script>
+{
+const SV = new Set(['statement','operator-learning','sampling','applications','future','references']);
+const route = () => {
+  const h = location.hash.slice(1);
+  const st = SV.has(h) || h.startsWith('ref-');
+  document.getElementById('statement').hidden = !st;
+  document.getElementById('home').hidden = st;
+  if (h === 'statement') scrollTo(0,0);
+  else if (h) document.getElementById(h)?.scrollIntoView();
+};
+addEventListener('hashchange', route);
+route();
+}
+</script>
+</body>
+</html>
